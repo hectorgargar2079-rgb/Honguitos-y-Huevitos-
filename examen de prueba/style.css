@@ -1,0 +1,341 @@
+body{
+    background-color: #f0f0f0;
+}
+div{
+    width: 100px;
+    height: 100px;
+    border: 1px solid black;
+}
+.Hongo.Huevo{
+    display: flex;
+}
+.C9,.C10,.C11,.C12,.C13,.C14{
+    .R9{
+        background-color:black
+    }
+}
+.C14,.C15,.C16{
+    .R10{
+        background-color:black
+    }
+}
+.C7,.C8,.C9{
+    .R10{
+        background-color:black
+    }
+}
+.C6,.C7{
+    .R11{
+        background-color:black
+    }
+}
+.C16,.C17{
+    .R11{
+        background-color:black
+    }
+}
+.C5,.C6{
+    .R12{
+        background-color:black
+    }
+}
+.C17,.C18{
+    .R12{
+        background-color:black
+    }
+}
+.C5{
+    .R12,.R13,.R14{
+        background-color:black
+    }
+}
+.C4{
+    .R14,.R15,.R16,.R17,.R18,.R19,.R20{
+        background-color:black
+    }
+}
+.C5,.C6,.C7{
+    .R20{
+        background-color:black
+    }
+}
+.C6{
+    .R21,.R22,.R23{
+        background-color:black
+    }
+}
+.C7{
+    .R23{
+        background-color:black
+    }
+}
+.C7,.C8,.C9,.C10,.C11,.C12,.C13,.C14,.C15,.C16{
+    .R24{
+        background-color:black
+    }
+}
+.C16{
+    .R23{
+        background-color:black
+    }
+}
+.C17{
+    .R23{
+        background-color:black
+    }
+}
+.C17{
+    .R22,.R21,.R20{
+        background-color:black
+    }
+}
+.C16,.C18,.C19{
+    .R20{
+        background-color:black
+    }
+}
+.C19{
+    .R14,.R15,.R16,.R17,.R18,.R19{
+        background-color:black
+    }
+}
+.C18{
+    .R14,.R13{
+        background-color:black
+    }
+}
+.C8,.C9,.C10,.C11,.C12,.C13,.C14,.C15,.C16{
+    .R19{
+        background-color: black;
+    }
+}
+.C7{
+    .R19{
+        background-color: black;
+    }
+}
+.C5,.C6{
+    .R18,.R19{
+        background-color: red;background-color: blue;
+    animation: cambiarcolor 2s infinite;
+    }
+}
+.C17,.C18{
+    .R18,.R19{
+        background-color: red;background-color: blue;
+    animation: cambiarcolor 2s infinite;
+    }
+}
+.C7,.C8,.C9{
+    .R18{
+        background-color: red;background-color: blue;
+    animation: cambiarcolor 2s infinite;
+    }
+}
+.C14,.C15,.C16{
+    .R18{
+        background-color: red;background-color: blue;
+    animation: cambiarcolor 2s infinite;
+    }
+}
+.C7,.C8,.C9,.C10,.C11,.C12,.C13,.C14,.C15,.C16{
+    .R13{
+        background-color: red;background-color: blue;
+    animation: cambiarcolor 2s infinite;
+    }
+}
+.C8{
+    .R14,.R15,.R16,.R17{
+        background-color: red;background-color: blue;
+    animation: cambiarcolor 2s infinite;
+    }
+}
+.C15{
+    .R14,.R15,.R16,.R17{
+        background-color: red;background-color: blue;
+    animation: cambiarcolor 2s infinite;
+    }
+}
+.C9,.C14{
+    .R14{
+        background-color: red;background-color: blue;
+    animation: cambiarcolor 2s infinite;
+    }
+}
+.C10,.C11,.C12,.C13{
+    .R12{
+        background-color: red;background-color: blue;
+    animation: cambiarcolor 2s infinite;
+    }
+}
+.C7,.C16{
+    .R12{
+        background-color: red;background-color: blue;
+    animation: cambiarcolor 2s infinite;
+    }
+}
+.C11,.C12{
+    .R10,.R11{
+        background-color: red;background-color: blue;
+    animation: cambiarcolor 2s infinite;
+    }
+}
+.C10,.C13{
+    .R20,.R21{
+        background-color: black
+    }
+}
+.C28,.C29,.C30,.C31,.C32,.C33{
+    .R24{
+        background-color: black
+    }
+}
+.C26,.C27{
+    .R23{
+        background-color: black
+    }
+}
+.C34,.C35{
+    .R23{
+        background-color: black
+    }
+}
+.C25,.C36{
+    .R22{
+        background-color: black
+    }
+}
+.C24{
+    .R17,.R18,.R19,.R20,.R21{
+        background-color: black
+    }
+}
+.C37{
+    .R17,.R18,.R19,.R20,.R21{
+        background-color: black
+    }
+}
+.C25,.C36{
+    .R14,.R15,.R16{
+        background-color: black
+    }
+}
+.C26,.C35{
+    .R11,.R12,.R13{
+        background-color: black
+    }
+}
+.C27,.C34{
+    .R10{
+        background-color: black
+    }
+}
+.C28,.C33{
+    .R9{
+        background-color: black
+    }
+}
+.C29,.C30,.C31,.C32{
+    .R8{
+        background-color: black
+    }
+}
+.C26{
+    .R18,.R19,.R20,.R21{
+        background-color: red;background-color: blue;
+    animation: cambiarcolor 2s infinite;
+    }
+}
+.C25,.C26{
+    .R17,.R18,.R19,.R20,.R21{
+        background-color: red;background-color: blue;
+    animation: cambiarcolor 2s infinite;
+    }
+}
+.C27,.C28{
+    .R11,.R12,.R13,.R14{
+        background-color: red;background-color: blue;
+    animation: cambiarcolor 2s infinite;
+    }
+}
+.C26,.C27{
+    .R14,.R15,.R16{
+        background-color: red;background-color: blue;
+    animation: cambiarcolor 2s infinite;
+    }
+}
+.C32,.C33{
+    .R10,.R11,.R12,.R13{
+        background-color: red;background-color: blue;
+    animation: cambiarcolor 2s infinite;
+    }
+}
+.C33{
+    .R14,.R15{
+        background-color: red;background-color: blue;
+    animation: cambiarcolor 2s infinite;
+    }
+}
+.C34{
+    .R10,.R11,.R12,.R13,.R14,.R15{
+        background-color: red;background-color: blue;
+    animation: cambiarcolor 2s infinite;
+    }
+}
+.C35{
+    .R19,.R20,.R21,.R22{
+        background-color: red;background-color: blue;
+    animation: cambiarcolor 2s infinite;
+    }
+}
+.C36{
+    .R19,.R20,.R21{
+        background-color: red;background-color: blue;
+    animation: cambiarcolor 2s infinite;
+    }
+}
+.C28{
+    .R18,.R19,.R20,.R21{
+        background-color: red;background-color: blue;
+    animation: cambiarcolor 2s infinite;
+    }
+}
+.C29,.C30,.C31,.C32{
+    .R17{
+        background-color: red;background-color: blue;
+    animation: cambiarcolor 2s infinite;
+    }
+}
+.C33{
+    .R18,.R19,.R20,.R21{
+        background-color: red;background-color: blue;
+    animation: cambiarcolor 2s infinite;
+    }
+}
+.C29,.C30,.C31,.C32{
+    .R22{
+        background-color: red; background-color: blue;
+    animation: cambiarcolor 2s infinite;
+    }
+}
+.C29,.C30,.C31,.C32{
+    .R18,.R19,.R20,.R21{ 
+        background-color: red;background-color: blue;
+    animation: cambiarcolor 2s infinite;
+    }
+}
+@keyframes cambiarcolor{
+    0%{
+        background-color: red;
+    }
+    50%{
+        background-color: blue;
+    }
+    100%{
+        background-color: red;
+    }
+}
+.Hongo.Huevo{
+    background-color: blue;
+    animation: cambiarcolor 2s infinite;
+}
